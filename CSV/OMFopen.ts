@@ -1,5 +1,5 @@
 export const OMF_OPEN_DATA = `Status pozycji,Portfel,Typ,Symbol,ISIN,Sektor,Okres inwestycji,Ostatni zakup,Ilość,Obecna wartość,Wartość zakupu,Zysk/Strata,ROI
-Otwarta,PPK,PPK,PPK,,,,2026-10-01,"99,3122","12 642,44 zł","4 218,00 zł","8 424,44 zł","199,73%"
+Otwarta,PPK,PPK,PPK,,,,2026-11-01,"101,3763","12 899,32 zł","4 364,79 zł","8 534,53 zł","195,53%"
 Otwarta,IKE,ETF,NDIA.L,IE00BZCQB185,,416,2026-08-07,"45,893700","1 523,50 zł","1 709,09 zł","-185,59 zł","-10,86%"
 Otwarta,IKE,ETF,IUIT.L,IE00B3WJKG14,"Information Technology",416,2026-08-07,"12,586000","2 485,99 zł","1 709,22 zł","776,77 zł","45,45%"
 Otwarta,IKE,ETF,NUKL.DE,IE000M7V94E1,,382,2026-08-07,"10,551700","1 777,20 zł","1 518,86 zł","258,34 zł","17,01%"
