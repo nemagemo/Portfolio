@@ -111,4 +111,5 @@ export const TRANSACTIONS_DATA = `Data,Portfel,Typ,Symbol,Ilość,Koszt,Waluta,S
 2026-12-01,IKE,Kupno,KLE,"9,000000","52,02 zł",PLN,
 2026-12-01,IKE,Kupno,KLE,"1,000000","5,78 zł",PLN,
 2026-12-01,IKE,Kupno,PLW,"0,232300","55,75 zł",PLN,
+2026-12-01,IKE,Kupno,FRO,"1,000000","28,50 zł",PLN,
 2026-12-01,IKE,Kupno,FRO,"1,000000","28,50 zł",PLN,`;
