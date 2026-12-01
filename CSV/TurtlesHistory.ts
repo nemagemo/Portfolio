@@ -6,6 +6,7 @@ export const TURTLES_HISTORY_DATA = `Data,Wkład,Zysk,ROI
 2026-08-01,"2 237,80 zł","95,51 zł","4,27%"
 2026-09-01,"2 249,93 zł","35,59 zł","1,58%"
 2026-10-01,"2 249,93 zł","46,08 zł","2,05%"
-2026-11-01,"2 249,93 zł","46,08 zł","2,05%"`;
+2026-11-01,"2 249,93 zł","-52,61 zł","-2,34%"
+2026-12-01,"2 249,93 zł","-52,61 zł","-2,34%"`;
 
-export const TURTLES_HISTORY_LAST_UPDATED = '2026-11-01';
+export const TURTLES_HISTORY_LAST_UPDATED = '2026-12-01';
