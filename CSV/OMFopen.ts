@@ -1,14 +1,14 @@
 export const OMF_OPEN_DATA = `Status pozycji,Portfel,Typ,Symbol,ISIN,Sektor,Okres inwestycji,Ostatni zakup,Ilość,Obecna wartość,Wartość zakupu,Zysk/Strata,ROI
 Otwarta,PPK,PPK,PPK,,,,2026-11-01,"101,3763","12 428,73 zł","4 364,79 zł","8 063,94 zł","184,75%"
-Otwarta,IKE,ETF,NDIA.L,IE00BZCQB185,,416,2026-08-07,"45,893700","1 798,87 zł","1 709,09 zł","89,78 zł","5,25%"
+Otwarta,IKE,ETF,NDIA.L,IE00BZCQB185,,416,2026-12-02,"49,120600","1 924,07 zł","1 834,29 zł","89,78 zł","4,89%"
 Otwarta,IKE,ETF,IUIT.L,IE00B3WJKG14,"Information Technology",416,2026-12-01,"13,259300","2 465,67 zł","1 834,16 zł","631,51 zł","34,43%"
 Otwarta,IKE,ETF,NUKL.DE,IE000M7V94E1,,382,2026-12-01,"11,333300","1 794,20 zł","1 643,78 zł","150,42 zł","9,15%"
 Otwarta,IKE,ETF,QUTM.DE,IE0007Y8Y157,"Information Technology",0,2026-12-01,"10,016100","938,11 zł","1 049,55 zł","-111,44 zł","-10,62%"
-Otwarta,IKE,Akcje,AMZN,US0231351067,"Consumer Discretionary",408,2026-08-11,"1,565100","1 660,33 zł","1 247,05 zł","413,28 zł","33,14%"
+Otwarta,IKE,Akcje,AMZN,US0231351067,"Consumer Discretionary",408,2026-12-01,"1,681300","1 785,30 zł","1 372,02 zł","413,28 zł","30,12%"
 Otwarta,IKE,Akcje,CRWD,US22788C1053,"Information Technology",412,2025-07-08,"2,597600","2 505,38 zł","847,70 zł","1 657,68 zł","195,55%"
 Otwarta,IKE,Akcje,MSFT,US5949181045,"Information Technology",416,2026-02-13,"0,584900","1 168,37 zł","950,67 zł","217,70 zł","22,90%"
 Otwarta,IKE,Akcje,PLW,PLPLAYW00015,"Communication Services",346,2026-12-01,"4,342300","1 046,26 zł","1 145,72 zł","-99,46 zł","-8,68%"
-Otwarta,IKE,Akcje,SFD,PLSFD0000013,"Consumer Staples",12,2026-08-10,"325,000000","984,75 zł","945,22 zł","39,53 zł","4,18%"
+Otwarta,IKE,Akcje,SFD,PLSFD0000013,"Consumer Staples",12,2026-12-01,"343,000000","1 039,29 zł","999,76 zł","39,53 zł","3,95%"
 Otwarta,IKE,Akcje,CDR,PLOPTTC00011,"Communication Services",416,2026-12-01,"5,889600","1 639,20 zł","1 110,10 zł","529,10 zł","47,66%"
 Otwarta,IKE,Akcje,LPP,PLLPP0000011,"Consumer Discretionary",416,2026-12-01,"0,058600","1 648,36 zł","995,89 zł","652,47 zł","65,52%"
 Otwarta,IKE,Akcje,KRU,PLKRK0000010,"Financials",412,2026-12-01,"2,857100","907,36 zł","1 186,57 zł","-279,21 zł","-23,53%"
@@ -20,7 +20,7 @@ Otwarta,IKE,Akcje,FAST,US3119001044,"Industrials",226,2025-05-06,"2,303200","499
 Otwarta,IKE,Akcje,GAW,GB0003718474,"Consumer Discretionary",412,2026-12-01,"1,659800","1 442,08 zł","1 171,29 zł","270,79 zł","23,12%"
 Otwarta,IKE,Akcje,ROL,US7757111049,"Industrials",412,2026-02-13,"4,203200","646,08 zł","855,77 zł","-209,69 zł","-24,50%"
 Otwarta,IKE,Akcje,FRO,PLFERRO00016,"Industrials",286,2026-12-01,"28,506800","804,49 zł","985,00 zł","-180,51 zł","-18,33%"
-Otwarta,IKE,Gotówka,PLN-IKE,,,0,2026-12-01,"0,000000","510,62 zł","510,62 zł","0,00 zł","0,00%"
+Otwarta,IKE,Gotówka,PLN-IKE,,,0,2026-12-02,"0,000000","205,91 zł","205,91 zł","0,00 zł","0,00%"
 Otwarta,Krypto,Krypto,POL,,,719,2024-10-04,"587,863288","182,43 zł","1 033,13 zł","-850,70 zł","-82,34%"
 Otwarta,Krypto,Krypto,ETH,,,997,2024-10-04,"0,098388","682,01 zł","956,50 zł","-274,49 zł","-28,70%"
 Otwarta,Krypto,Krypto,NEAR,,,934,2026-06-06,"59,619531","792,00 zł","652,06 zł","139,94 zł","21,46%"
@@ -95,4 +95,4 @@ Otwarta,Żółwie,Akcje,TAR,,"Heliogabal",0,2026-08-25,"1,000000","108,00 zł","
 Otwarta,Żółwie,Gotówka,PLN,,"Heliogabal",0,2026-08-25,0,"0,00 zł","0,00 zł","0,00 zł","0,00%"
 Otwarta,Gotówka,Gotówka,PLN,,,382,2026-06-03,"0,000000","0,00 zł","0,00 zł","0,00 zł","0,00%"`;
 
-export const OMF_LAST_UPDATED = '2026-12-01';
+export const OMF_LAST_UPDATED = '2026-12-02';
