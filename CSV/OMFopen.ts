@@ -20,7 +20,7 @@ Otwarta,IKE,Akcje,FAST,US3119001044,"Industrials",226,2025-05-06,"2,303200","499
 Otwarta,IKE,Akcje,GAW,GB0003718474,"Consumer Discretionary",412,2026-12-01,"1,659800","1 442,08 zł","1 171,29 zł","270,79 zł","23,12%"
 Otwarta,IKE,Akcje,ROL,US7757111049,"Industrials",412,2026-02-13,"4,203200","646,08 zł","855,77 zł","-209,69 zł","-24,50%"
 Otwarta,IKE,Akcje,FRO,PLFERRO00016,"Industrials",286,2026-12-01,"28,506800","804,49 zł","985,00 zł","-180,51 zł","-18,33%"
-Otwarta,IKE,Gotówka,PLN-IKE,,,0,2026-12-03,"0,000000","0,00 zł","0,00 zł","0,00 zł","0,00%"
+Otwarta,IKE,Gotówka,PLN-IKE,,,0,2026-12-04,"0,000000","3,59 zł","3,59 zł","0,00 zł","0,00%"
 Otwarta,Krypto,Krypto,POL,,,719,2024-10-04,"587,863288","182,43 zł","1 033,13 zł","-850,70 zł","-82,34%"
 Otwarta,Krypto,Krypto,ETH,,,997,2024-10-04,"0,098388","682,01 zł","956,50 zł","-274,49 zł","-28,70%"
 Otwarta,Krypto,Krypto,NEAR,,,934,2026-06-06,"59,619531","792,00 zł","652,06 zł","139,94 zł","21,46%"
@@ -95,4 +95,4 @@ Otwarta,Żółwie,Akcje,TAR,,"Heliogabal",0,2026-08-25,"1,000000","108,00 zł","
 Otwarta,Żółwie,Gotówka,PLN,,"Heliogabal",0,2026-08-25,0,"0,00 zł","0,00 zł","0,00 zł","0,00%"
 Otwarta,Gotówka,Gotówka,PLN,,,382,2026-06-03,"0,000000","0,00 zł","0,00 zł","0,00 zł","0,00%"`;
 
-export const OMF_LAST_UPDATED = '2026-12-03';
+export const OMF_LAST_UPDATED = '2026-12-04';
