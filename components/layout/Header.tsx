@@ -1,6 +1,6 @@
 
 import React, { useState, useMemo } from 'react';
-import { Building2, Bitcoin, LineChart, Menu, X, RefreshCw, Wifi, WifiOff, AlertCircle, Turtle } from 'lucide-react';
+import { Building2, Bitcoin, LineChart, Menu, X, RefreshCw, Wifi, WifiOff, AlertCircle, Turtle, Download } from 'lucide-react';
 import { PortfolioType, OMFDataRow } from '../../types';
 import { Theme, themeStyles } from '../../theme/styles';
 import { HeaderLogo } from '../logos/HeaderLogo';
@@ -16,6 +16,7 @@ interface HeaderProps {
   fetchPrices: () => Promise<void>;
   onlinePrices: Record<string, number> | null;
   omfActiveAssets: OMFDataRow[];
+  onExportData: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -26,7 +27,8 @@ export const Header: React.FC<HeaderProps> = ({
   isRefreshing,
   fetchPrices,
   onlinePrices,
-  omfActiveAssets
+  omfActiveAssets,
+  onExportData
 }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const styles = themeStyles[theme];
@@ -117,8 +119,18 @@ export const Header: React.FC<HeaderProps> = ({
           <button onClick={() => handlePortfolioChange('TURTLE')} className={`flex items-center md:px-2 md:py-1 md:text-[10px] lg:px-4 lg:py-1.5 lg:text-sm font-medium transition-all whitespace-nowrap ${portfolioType === 'TURTLE' ? styles.buttonActive : styles.buttonInactive} rounded-md`} title="Żółwie"><Turtle size={16} /></button>
         </div>
 
-        {/* RIGHT: Status & Hamburger */}
-        <div className="flex-1 flex items-center justify-end space-x-0.5 md:space-x-1 lg:space-x-3">
+        {/* RIGHT: Export, Status & Hamburger */}
+        <div className="flex-1 flex items-center justify-end space-x-1.5 md:space-x-2 lg:space-x-3">
+           {/* Export Complete Financial Archive Button */}
+           <button
+              onClick={onExportData}
+              className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition-colors"
+              title="Eksportuj pełne dane finansowe i transakcyjne wraz ze schematem i formułami (JSON)"
+           >
+              <Download size={15} />
+              <span className="hidden lg:inline">Eksportuj dane</span>
+           </button>
+
            {/* Status Indicator */}
            {isOfflineValid && (
               <div 
@@ -179,6 +191,16 @@ export const Header: React.FC<HeaderProps> = ({
                     <Turtle size={20} className="mb-1" /> Żółwie
                  </button>
               </div>
+              <button
+                onClick={() => {
+                  onExportData();
+                  setIsMobileMenuOpen(false);
+                }}
+                className="flex items-center justify-center gap-2 px-4 py-2.5 mt-1 rounded-lg text-sm font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition-colors"
+              >
+                <Download size={16} />
+                <span>Eksportuj pełne dane (JSON)</span>
+              </button>
            </div>
         </div>
       )}

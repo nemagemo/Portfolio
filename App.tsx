@@ -13,6 +13,7 @@ import { TurtleDashboard } from './components/dashboards/TurtleDashboard';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { MobileNotice } from './components/MobileNotice';
+import { downloadPortfolioExportJSON } from './utils/exportPortfolioData';
 
 export const App: React.FC = () => {
   const [portfolioType, setPortfolioType] = useState<PortfolioType>('OMF');
@@ -85,6 +86,15 @@ export const App: React.FC = () => {
     setShowTaxComparison(false);
   };
 
+  const handleExportData = () => {
+    downloadPortfolioExportJSON({
+      pricingMode,
+      onlinePrices,
+      historyPrices,
+      benchmarks,
+    });
+  };
+
   const isOfflineValid = (portfolioType === 'OMF' && omfReport?.isConsistent) || (portfolioType !== 'OMF' && portfolioType !== 'TURTLE' && report?.isValid);
 
   return (
@@ -99,6 +109,7 @@ export const App: React.FC = () => {
         fetchPrices={fetchPrices}
         onlinePrices={onlinePrices}
         omfActiveAssets={omfActiveAssets}
+        onExportData={handleExportData}
       />
 
       <main className="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full relative">

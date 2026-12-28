@@ -1,5 +1,5 @@
 export const OMF_OPEN_DATA = `Status pozycji,Portfel,Typ,Symbol,ISIN,Sektor,Okres inwestycji,Ostatni zakup,Ilość,Obecna wartość,Wartość zakupu,Zysk/Strata,ROI
-Otwarta,PPK,PPK,PPK,,,,2026-11-01,"101,3763","12 428,73 zł","4 364,79 zł","8 063,94 zł","184,75%"
+Otwarta,PPK,PPK,PPK,,,,2026-12-28,"103,4332","12 685,61 zł","4 511,58 zł","8 174,03 zł","181,18%"
 Otwarta,IKE,ETF,NDIA.L,IE00BZCQB185,,416,2026-12-02,"49,120600","1 924,07 zł","1 834,29 zł","89,78 zł","4,89%"
 Otwarta,IKE,ETF,IUIT.L,IE00B3WJKG14,"Information Technology",416,2026-12-01,"13,259300","2 465,67 zł","1 834,16 zł","631,51 zł","34,43%"
 Otwarta,IKE,ETF,NUKL.DE,IE000M7V94E1,,382,2026-12-01,"11,333300","1 794,20 zł","1 643,78 zł","150,42 zł","9,15%"
@@ -20,7 +20,7 @@ Otwarta,IKE,Akcje,FAST,US3119001044,"Industrials",226,2025-05-06,"2,303200","499
 Otwarta,IKE,Akcje,GAW,GB0003718474,"Consumer Discretionary",412,2026-12-01,"1,659800","1 442,08 zł","1 171,29 zł","270,79 zł","23,12%"
 Otwarta,IKE,Akcje,ROL,US7757111049,"Industrials",412,2026-02-13,"4,203200","646,08 zł","855,77 zł","-209,69 zł","-24,50%"
 Otwarta,IKE,Akcje,FRO,PLFERRO00016,"Industrials",286,2026-12-01,"28,506800","804,49 zł","985,00 zł","-180,51 zł","-18,33%"
-Otwarta,IKE,Gotówka,PLN-IKE,,,0,2026-12-04,"0,000000","3,59 zł","3,59 zł","0,00 zł","0,00%"
+Otwarta,IKE,Gotówka,PLN-IKE,,,0,2026-12-16,"0,000000","9,40 zł","9,40 zł","0,00 zł","0,00%"
 Otwarta,Krypto,Krypto,POL,,,719,2024-10-04,"587,863288","182,43 zł","1 033,13 zł","-850,70 zł","-82,34%"
 Otwarta,Krypto,Krypto,ETH,,,997,2024-10-04,"0,098388","682,01 zł","956,50 zł","-274,49 zł","-28,70%"
 Otwarta,Krypto,Krypto,NEAR,,,934,2026-06-06,"59,619531","792,00 zł","652,06 zł","139,94 zł","21,46%"
@@ -95,4 +95,4 @@ Otwarta,Żółwie,Akcje,TAR,,"Heliogabal",0,2026-08-25,"1,000000","108,00 zł","
 Otwarta,Żółwie,Gotówka,PLN,,"Heliogabal",0,2026-08-25,0,"0,00 zł","0,00 zł","0,00 zł","0,00%"
 Otwarta,Gotówka,Gotówka,PLN,,,382,2026-06-03,"0,000000","0,00 zł","0,00 zł","0,00 zł","0,00%"`;
 
-export const OMF_LAST_UPDATED = '2026-12-04';
+export const OMF_LAST_UPDATED = '2026-12-28';
