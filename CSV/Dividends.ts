@@ -78,4 +78,6 @@ export const DIVIDENDS_DATA = `Data,Portfel,Symbol,Kwota,Status
 2026-12-04,Żółwie,COST,"2,59 zł",Aktywna
 2026-12-10,IKE,MSFT,"1,99 zł",Aktywna
 2026-12-10,IKE,ROL,"2,92 zł",Aktywna
-2026-12-16,Żółwie,VRG,"0,90 zł",Aktywna`;
+2026-12-16,Żółwie,VRG,"0,90 zł",Aktywna
+2026-12-29,IKE,CDR,"7,07 zł",Aktywna
+2027-01-01,Żółwie,HWBK,"0,56 zł",Aktywna`;
